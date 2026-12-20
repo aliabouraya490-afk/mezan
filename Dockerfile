@@ -5,7 +5,7 @@ WORKDIR /app
 
 # تثبيت الاعتماديات (نحتاج tsx وvite وقت التشغيل/البناء)
 COPY package.json ./
-RUN npm install --no-audit --no-fund
+RUN npm install --legacy-peer-deps --no-audit --no-fund
 
 # نسخ الشيفرة وبناء الواجهة (ينتج مجلد dist)
 COPY . .
